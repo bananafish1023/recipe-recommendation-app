@@ -1,0 +1,451 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 30px;
+}
+
+/* 头部样式 */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+header h1 {
+    color: #ff6b6b;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header h1 i {
+    margin-right: 15px;
+    color: #ff8e53;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* 应用容器 */
+.app-container {
+    position: relative;
+    min-height: 500px;
+}
+
+.screen {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 输入页面 */
+.input-content {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.input-icon {
+    font-size: 5rem;
+    color: #ff6b6b;
+    margin-bottom: 20px;
+}
+
+.input-content h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+.input-content p {
+    color: #666;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.example-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.example-list li {
+    background-color: #fff5f5;
+    color: #ff6b6b;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 1rem;
+    border: 1px solid #ffd6d6;
+}
+
+.input-container {
+    display: flex;
+    gap: 15px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+#query-input {
+    flex: 1;
+    padding: 18px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+#query-input:focus {
+    outline: none;
+    border-color: #ff6b6b;
+    box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+}
+
+/* 按钮样式 */
+.btn-primary, .btn-secondary {
+    padding: 18px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary i, .btn-secondary i {
+    margin-left: 10px;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #ff6b6b, #ff8e53);
+    color: white;
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 107, 107, 0.6);
+}
+
+.btn-secondary {
+    background-color: #f0f0f0;
+    color: #555;
+}
+
+.btn-secondary:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+/* 快速标签 */
+.quick-tags {
+    margin-top: 40px;
+}
+
+.quick-tags h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tag {
+    background-color: #e6f7ff;
+    color: #0066cc;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #b3e0ff;
+}
+
+.tag:hover {
+    background-color: #d1ecff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 102, 204, 0.2);
+}
+
+/* 结果页面 */
+.results-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.results-header h2 {
+    color: #ff6b6b;
+    margin-bottom: 15px;
+    font-size: 2.2rem;
+}
+
+.results-header p {
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* 推荐卡片 */
+.recommendations-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-top: 5px solid #ff6b6b;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card.top-1 {
+    border-top-color: gold;
+    position: relative;
+}
+
+.recipe-card.top-1::before {
+    content: "🥇 最推荐";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: gold;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.recipe-card.top-2 {
+    border-top-color: silver;
+}
+
+.recipe-card.top-3 {
+    border-top-color: #cd7f32;
+}
+
+.card-header {
+    background: linear-gradient(to right, #ff6b6b, #ff8e53);
+    color: white;
+    padding: 20px;
+}
+
+.card-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.cuisine-badge {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 3px 10px;
+    border-radius: 15px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.info-section {
+    margin-bottom: 20px;
+}
+
+.info-section h4 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.info-section h4 i {
+    margin-right: 8px;
+    color: #ff6b6b;
+}
+
+.calories-info {
+    background-color: #fff5f5;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    color: #ff6b6b;
+    border-left: 4px solid #ff6b6b;
+}
+
+.ingredients-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ingredient {
+    background-color: #f0f9ff;
+    color: #0066cc;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    border: 1px solid #cce7ff;
+}
+
+.tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.recipe-tag {
+    background-color: #f0e6ff;
+    color: #6a11cb;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* 结果操作按钮 */
+.results-actions {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* 加载屏幕 */
+.loading-content {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.spinner {
+    font-size: 4rem;
+    color: #ff6b6b;
+    margin-bottom: 20px;
+}
+
+.loading-content h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.loading-content p {
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* 页脚 */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: #999;
+    font-size: 0.9rem;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.stats {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #ff6b6b;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .input-content {
+        padding: 20px 15px;
+    }
+    
+    .input-container {
+        flex-direction: column;
+    }
+    
+    #query-input {
+        width: 100%;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .recommendations-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .example-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .tags-container {
+        justify-content: center;
+    }
+}

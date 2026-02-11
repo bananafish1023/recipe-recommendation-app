@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今日菜谱推荐</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-utensils"></i> 今日菜谱推荐</h1>
+            <p class="subtitle">告诉我你想吃什么，为你推荐5道美味菜谱</p>
+        </header>
+
+        <main>
+            <div class="app-container">
+                <!-- 输入页面 -->
+                <div id="input-screen" class="screen active">
+                    <div class="input-content">
+                        <div class="input-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h2>你想吃什么？</h2>
+                        <p>描述你的需求，例如：</p>
+                        <ul class="example-list">
+                            <li>想吃带汤的</li>
+                            <li>来点辣的</li>
+                            <li>清淡健康的</li>
+                            <li>下饭菜</li>
+                            <li>川菜</li>
+                            <li>海鲜</li>
+                            <li>快手菜</li>
+                        </ul>
+                        
+                        <div class="input-container">
+                            <input type="text" id="query-input" placeholder="例如：想吃带汤的菜...">
+                            <button id="search-btn" class="btn-primary">
+                                推荐菜谱 <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="quick-tags">
+                            <h3>快速选择：</h3>
+                            <div class="tags-container">
+                                <span class="tag" data-query="带汤的">带汤的</span>
+                                <span class="tag" data-query="辣的">辣的</span>
+                                <span class="tag" data-query="清淡的">清淡的</span>
+                                <span class="tag" data-query="下饭菜">下饭菜</span>
+                                <span class="tag" data-query="川菜">川菜</span>
+                                <span class="tag" data-query="海鲜">海鲜</span>
+                                <span class="tag" data-query="快手菜">快手菜</span>
+                                <span class="tag" data-query="蒸菜">蒸菜</span>
+                                <span class="tag" data-query="凉菜">凉菜</span>
+                                <span class="tag" data-query="肉菜">肉菜</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 结果页面 -->
+                <div id="results-screen" class="screen">
+                    <div class="results-header">
+                        <h2><i class="fas fa-concierge-bell"></i> 为您推荐的菜谱</h2>
+                        <p id="query-display"></p>
+                    </div>
+
+                    <div id="recommendations-container" class="recommendations-container"></div>
+
+                    <div class="results-actions">
+                        <button id="back-btn" class="btn-secondary">
+                            <i class="fas fa-arrow-left"></i> 重新搜索
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 加载状态 -->
+                <div id="loading-screen" class="screen">
+                    <div class="loading-content">
+                        <div class="spinner">
+                            <i class="fas fa-utensils fa-spin"></i>
+                        </div>
+                        <h3>正在搜索菜谱...</h3>
+                        <p>我们正在从50道菜谱中为您匹配最合适的美味</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 今日菜谱推荐 | 本推荐仅供参考，实际烹饪请根据个人口味调整</p>
+            <p class="stats">数据库：50道菜谱 | 涵盖12大菜系</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
